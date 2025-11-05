@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="tr" class="no-js">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Lezzet Noktası — Restoran</title>
+  <meta name="description" content="Animasyonlu ve interaktif restoran web sitesi şablonu." />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#icerik">İçeriğe geç</a>
+
+  <header class="site-header" data-elevate>
+    <div class="container nav">
+      <a class="logo" href="index.html">
+        <span class="logo-mark" aria-hidden="true">🍽️</span>
+        <span class="logo-text">Lezzet Noktası</span>
+      </a>
+
+      <nav aria-label="Ana menü">
+        <button class="nav-toggle" aria-expanded="false" aria-controls="ana-menu">
+          <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+          <span class="sr-only">Menüyü aç/kapat</span>
+        </button>
+        <ul id="ana-menu" class="nav-list">
+          <li><a href="menu.html">Menü</a></li>
+          <li><a href="#hakkimizda">Hakkımızda</a></li>
+          <li><a href="#iletisim">İletişim</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button id="themeToggle" class="btn ghost" aria-pressed="false" title="Tema değiştir">🌙</button>
+        <a href="#rezervasyon" class="btn primary">Rezervasyon</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="icerik">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1 class="hero-title">
+            <span class="reveal">Şehrin</span> 
+            <span class="reveal delay-1">en taze</span> 
+            <span class="reveal delay-2">lezzetleri</span>
+          </h1>
+          <p class="hero-subtitle">Mevsimlik malzemelerle hazırlanan yaratıcı tabaklar. Sıcak bir atmosfer, sade bir şıklık.</p>
+          <div class="hero-ctas">
+            <a class="btn primary" href="menu.html">Menüye Göz At</a>
+            <button class="btn outline" data-open-modal="#rezModal">Rezervasyon Yap</button>
+          </div>
+        </div>
+        <div class="hero-media">
+          <div class="blob" aria-hidden="true"></div>
+          <img class="hero-img float" src="assets/img/burger.jpg" alt="Şef tabağı görseli" />
+        </div>
+      </div>
+      <div class="scroll-indicator" aria-hidden="true">↓</div>
+    </section>
+
+    <!-- Öne Çıkanlar (küçük slider) -->
+    <section class="featured">
+      <div class="container">
+        <h2 class="section-title">Şefin Önerileri</h2>
+        <div class="snap-row" role="list">
+          <article class="card snap" role="listitem">
+            <img src="assets/img/burger.jpg" alt="Öneri 1" />
+            <div class="card-body">
+              <h3>Izgara Levrek</h3>
+              <p>Rezene & limon sos ile.</p>
+            </div>
+          </article>
+          <article class="card snap" role="listitem">
+            <img src="assets/img/burger.jpg" alt="Öneri 2" />
+            <div class="card-body">
+              <h3>Köz Patlıcanlı Bonfile</h3>
+              <p>Demiglace & çıtır adaçayı.</p>
+            </div>
+          </article>
+          <article class="card snap" role="listitem">
+            <img src="assets/img/burger.jpg" alt="Öneri 3" />
+            <div class="card-body">
+              <h3>Trüflü Mantı</h3>
+              <p>Yoğurt köpüğü & acı tereyağı.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hakkımızda -->
+    <section id="hakkimizda" class="about">
+      <div class="container about-grid">
+        <div>
+          <h2 class="section-title">Hakkımızda</h2>
+          <p>Lezzet Noktası, yerel üreticilerle çalışan, sürdürülebilirliğe önem veren modern bir mutfak anlayışını benimser. Amacımız, misafirlerimizi sade ve özenli tabaklarla mutlu etmek.</p>
+          <ul class="ticks">
+            <li>Mevsimlik & yerel ürünler</li>
+            <li>Vejetaryen & vegan seçenekler</li>
+            <li>Glütensiz alternatifler</li>
+          </ul>
+        </div>
+        <div class="about-media">
+          <img class="rounded" src="assets/img/burger.jpg" alt="Restoran iç mekânı" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Rezervasyon -->
+    <section id="rezervasyon" class="reservation">
+      <div class="container">
+        <h2 class="section-title">Rezervasyon</h2>
+        <form id="rezForm" class="form" novalidate>
+          <div class="field">
+            <label for="ad">Ad Soyad</label>
+            <input id="ad" name="ad" type="text" required placeholder="Adınız Soyadınız" />
+            <small class="error"></small>
+          </div>
+          <div class="field">
+            <label for="tel">Telefon</label>
+            <input id="tel" name="tel" type="tel" required placeholder="05xx xxx xx xx" />
+            <small class="error"></small>
+          </div>
+          <div class="field">
+            <label for="kisi">Kişi Sayısı</label>
+            <input id="kisi" name="kisi" type="number" min="1" max="20" value="2" required />
+            <small class="error"></small>
+          </div>
+          <div class="field">
+            <label for="tarih">Tarih</label>
+            <input id="tarih" name="tarih" type="date" required />
+            <small class="error"></small>
+          </div>
+          <div class="field">
+            <label for="saat">Saat</label>
+            <input id="saat" name="saat" type="time" required />
+            <small class="error"></small>
+          </div>
+          <div class="field">
+            <label for="not">Not</label>
+            <textarea id="not" name="not" rows="3" placeholder="Özel istekler (opsiyonel)"></textarea>
+          </div>
+          <button class="btn primary" type="submit">Gönder</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- İletişim -->
+    <section id="iletisim" class="contact">
+      <div class="container contact-grid">
+        <div>
+          <h2 class="section-title">İletişim</h2>
+          <ul class="contact-list">
+            <li><strong>Adres:</strong> Örnek Mah., Örnek Cad. No:12, İstanbul</li>
+            <li><strong>Telefon:</strong> <a href="tel:+905551112233">+90 555 111 22 33</a></li>
+            <li><strong>E-posta:</strong> <a href="mailto:info@lezzetnoktasi.com">info@lezzetnoktasi.com</a></li>
+          </ul>
+          <div class="socials" aria-label="Sosyal medya">
+            <a href="#" aria-label="Instagram" class="social">
+              <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm5 5a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm6.5-.25a1.25 1.25 0 1 0 0 2.5 1.25 1.25 0 0 0 0-2.5z"/></svg>
+            </a>
+            <a href="#" aria-label="Facebook" class="social">
+              <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 22v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3V2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4z"/></svg>
+            </a>
+          </div>
+        </div>
+        <iframe class="map" title="Harita" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          src="https://maps.google.com/maps?q=Istanbul&t=m&z=12&output=embed&iwloc=near">
+        </iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container ftr">
+      <p>© <span id="yil"></span> Lezzet Noktası.</p>
+      <button class="btn tiny ghost" data-open-modal="#kvkk">KVKK</button>
+    </div>
+  </footer>
+
+  <!-- Rezervasyon Modal -->
+  <div class="modal" id="rezModal" aria-hidden="true" role="dialog" aria-labelledby="rezBaslik">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-card" role="document">
+      <header class="modal-head">
+        <h3 id="rezBaslik">Hızlı Rezervasyon</h3>
+        <button class="icon-btn" data-close-modal aria-label="Kapat">✕</button>
+      </header>
+      <div class="modal-body">
+        <form id="quickRez" class="form compact" novalidate>
+          <div class="field">
+            <label for="qr-ad">Ad</label>
+            <input id="qr-ad" name="ad" required />
+            <small class="error"></small>
+          </div>
+          <div class="field">
+            <label for="qr-tel">Telefon</label>
+            <input id="qr-tel" name="tel" type="tel" required />
+            <small class="error"></small>
+          </div>
+          <div class="field">
+            <label for="qr-kisi">Kişi</label>
+            <input id="qr-kisi" name="kisi" type="number" min="1" max="20" value="2" required />
+            <small class="error"></small>
+          </div>
+          <button class="btn primary" type="submit">Gönder</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- KVKK Modal -->
+  <div class="modal" id="kvkk" aria-hidden="true" role="dialog" aria-labelledby="kvkkBaslik">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-card" role="document">
+      <header class="modal-head">
+        <h3 id="kvkkBaslik">KVKK Aydınlatma Metni</h3>
+        <button class="icon-btn" data-close-modal aria-label="Kapat">✕</button>
+      </header>
+      <div class="modal-body">
+        <p>KVKK metninizi buraya ekleyin.</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="tr" class="no-js">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Menü — Lezzet Noktası</title>
+  <meta name="description" content="Restoran menüsü: kahvaltı, başlangıç, ana yemek, içecek, tatlı." />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#icerik">İçeriğe geç</a>
+
+  <header class="site-header" data-elevate>
+    <div class="container nav">
+      <a class="logo" href="index.html">
+        <span class="logo-mark" aria-hidden="true">🍽️</span>
+        <span class="logo-text">Lezzet Noktası</span>
+      </a>
+
+      <nav aria-label="Ana menü">
+        <button class="nav-toggle" aria-expanded="false" aria-controls="ana-menu">
+          <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+          <span class="sr-only">Menüyü aç/kapat</span>
+        </button>
+        <ul id="ana-menu" class="nav-list">
+          <li><a href="menu.html" aria-current="page">Menü</a></li>
+          <li><a href="index.html#hakkimizda">Hakkımızda</a></li>
+          <li><a href="index.html#iletisim">İletişim</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button id="themeToggle" class="btn ghost" aria-pressed="false" title="Tema değiştir">🌙</button>
+        <a href="index.html#rezervasyon" class="btn primary">Rezervasyon</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="icerik">
+    <!-- Kategori Seçimi (Sayfanın üst bölümü) -->
+    <section class="menu-top">
+      <div class="container">
+        <h1 class="section-title">Menü</h1>
+        <div class="filters wrap" role="group" aria-label="Kategori filtreleri">
+          <button class="chip is-active" data-filter="*">Hepsi</button>
+          <button class="chip" data-filter="kahvalti">Kahvaltı</button>
+          <button class="chip" data-filter="baslangic">Başlangıç</button>
+          <button class="chip" data-filter="ana">Ana Yemek</button>
+          <button class="chip" data-filter="icecek">İçecek</button>
+          <button class="chip" data-filter="tatli">Tatlı</button>
+          <!-- İstediğin kadar kategori ekleyebilirsin -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Menü Grid -->
+    <section class="menu page-menu">
+      <div class="container">
+        <div class="menu-grid" id="menuGrid">
+          <!-- Kahvaltı -->
+          <article class="card menu-card" data-category="kahvalti" tabindex="0">
+            <img class="thumb" src="assets/img/burger.jpg" alt="Serpme Kahvaltı" />
+            <div class="card-body">
+              <h3 class="title">Serpme Kahvaltı</h3>
+              <p class="desc">Peynirler, zeytinler, reçeller, sıcaklar.</p>
+              <div class="meta">
+                <span class="price">₺390</span>
+                <button class="btn tiny add" data-item="Serpme Kahvaltı">Sepete</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Başlangıç -->
+          <article class="card menu-card" data-category="baslangic" tabindex="0">
+            <img class="thumb" src="assets/img/burger.jpg" alt="Zeytinyağlı Enginar" />
+            <div class="card-body">
+              <h3 class="title">Zeytinyağlı Enginar</h3>
+              <p class="desc">Bezelye, havuç ve dereotu ile.</p>
+              <div class="meta">
+                <span class="price">₺210</span>
+                <button class="btn tiny add" data-item="Zeytinyağlı Enginar">Sepete</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Ana Yemek -->
+          <article class="card menu-card" data-category="ana" tabindex="0">
+            <img class="thumb" src="assets/img/burger.jpg" alt="Fırınlanmış Somon" />
+            <div class="card-body">
+              <h3 class="title">Fırınlanmış Somon</h3>
+              <p class="desc">Kavrulmuş sebzeler ve fesleğen yağı.</p>
+              <div class="meta">
+                <span class="price">₺520</span>
+                <button class="btn tiny add" data-item="Fırınlanmış Somon">Sepete</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- İçecek -->
+          <article class="card menu-card" data-category="icecek" tabindex="0">
+            <img class="thumb" src="assets/img/burger.jpg" alt="Ev Yapımı Limonata" />
+            <div class="card-body">
+              <h3 class="title">Ev Yapımı Limonata</h3>
+              <p class="desc">Nane ve limon kabuğu.</p>
+              <div class="meta">
+                <span class="price">₺95</span>
+                <button class="btn tiny add" data-item="Ev Yapımı Limonata">Sepete</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Tatlı -->
+          <article class="card menu-card" data-category="tatli" tabindex="0">
+            <img class="thumb" src="assets/img/burger.jpg" alt="San Sebastian" />
+            <div class="card-body">
+              <h3 class="title">San Sebastian</h3>
+              <p class="desc">Orman meyveli coulis ile.</p>
+              <div class="meta">
+                <span class="price">₺260</span>
+                <button class="btn tiny add" data-item="San Sebastian">Sepete</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Daha fazla kartı kopyalayıp data-category'yi ayarlayarak ekleyebilirsin -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container ftr">
+      <p>© <span id="yil"></span> Lezzet Noktası.</p>
+      <button class="btn tiny ghost" data-open-modal="#kvkk">KVKK</button>
+    </div>
+  </footer>
+
+  <!-- KVKK Modal -->
+  <div class="modal" id="kvkk" aria-hidden="true" role="dialog" aria-labelledby="kvkkBaslik">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-card" role="document">
+      <header class="modal-head">
+        <h3 id="kvkkBaslik">KVKK Aydınlatma Metni</h3>
+        <button class="icon-btn" data-close-modal aria-label="Kapat">✕</button>
+      </header>
+      <div class="modal-body">
+        <p>KVKK metninizi buraya ekleyin.</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/app.js" defer></script>
+</body>
+</html>
